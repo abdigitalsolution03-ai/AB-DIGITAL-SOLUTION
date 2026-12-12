@@ -12,7 +12,6 @@ const hardcodedTeam = [
   { name: 'Abhay Sharma', role: 'Video Editor', bio: 'Edits reels and long form videos focused on retention and growth.', color: '#10B981', image: '/team/page_5.png' },
   { name: 'Subham', role: 'Performance Marketer', bio: 'Runs data driven Meta and Google Ads campaigns for maximum ROI.', color: '#EF4444', image: '/team/page_6.png' },
   { name: 'Shubham', role: 'Software Engineer', bio: 'Builds scalable web applications and robust backend systems with clean code.', color: '#10B981', image: '/team/subham.png' },
-  { name: 'Deepanshu Singh Adhikari', role: 'Website Developer', bio: 'Builds fast, modern websites that turn visitors into paying customers.', color: '#4D7AFF', image: '/team/page_7.png' },
   { name: 'Pooja', role: 'Graphic Designer', bio: 'Designs thumbnails, social creatives and premium brand visuals daily.', color: '#F59E0B', image: '/team/page_8.png' },
 ]
 

@@ -94,7 +94,7 @@ const defaultContent: SiteContent = {
     plans: [
       { name: 'Silver', price: '20,000', description: 'For small & growing businesses', features: ['Instagram + Facebook Management', '6 Static Posts', '12 Reels', 'Captions + Hashtags', 'Content Calendar', 'Professional Reel Editing', '2 On-Site Visits / Month', 'Basic Graphic Designing', 'Monthly Performance Report', '1 Strategy Call / Month'], popular: false },
       { name: 'Gold', price: '30,000', description: 'For growing businesses & content creators', features: ['Instagram + Facebook + YouTube Management', '8 Static Posts', '15 Reels', '3 Long-Form YouTube Videos', 'YouTube Video Thumbnails', 'Captions + Hashtags', 'Content Calendar & Strategy', 'Professional Reel Editing', '2 Meta Ads Campaigns', '1 Google Ads Campaign', '3 On-Site Visits / Month', 'YouTube SEO', 'Monthly Analytics Report', '2 Strategy Calls / Month'], popular: true },
-      { name: 'Platinum', price: '45,000', description: 'For established brands & personal brands', features: ['Instagram + Facebook + YouTube + LinkedIn Management', '10 Static Posts', '18 Reels', 'Reel Cover / Thumbnail for Every Reel', 'Daily Stories', '4 Long-Form YouTube Videos', 'YouTube Thumbnail for Every Long Video', 'Premium Content Strategy', 'Professional Video & Reel Editing', '4 On-Site Visits / Month', '2 Meta Ads Campaigns', '2 Google Ads Campaigns', 'YouTube SEO', 'Monthly Analytics & Performance Report', '2 Strategy Meetings / Month', 'Dedicated Account Management'], popular: false },
+      { name: 'Platinum', price: '50,000', description: 'For established brands & personal brands', features: ['Instagram + Facebook + YouTube + LinkedIn Management', '10 Static Posts', '18 Reels', 'Reel Cover / Thumbnail for Every Reel', 'Daily Stories', '4 Long-Form YouTube Videos', 'YouTube Thumbnail for Every Long Video', 'Premium Content Strategy', 'Professional Video & Reel Editing', '4 On-Site Visits / Month', '2 Meta Ads Campaigns', '2 Google Ads Campaigns', 'YouTube SEO', 'Monthly Analytics & Performance Report', '2 Strategy Meetings / Month', 'Dedicated Account Management'], popular: false },
     ],
   },
   process: {
@@ -138,11 +138,10 @@ const defaultContent: SiteContent = {
       { name: 'Ansh', role: 'Social Media Manager', bio: 'Manages social growth, content calendars and campaigns.' },
       { name: 'Abhay Sharma', role: 'Video Editor', bio: 'Edits reels and long-form videos focused on retention.' },
       { name: 'Subham', role: 'Performance Marketer', bio: 'Runs Meta and Google Ads for maximum ROI.' },
-      { name: 'Deepanshu Singh Adhikari', role: 'Website Developer', bio: 'Builds fast, modern websites that convert visitors.' },
       { name: 'Pooja', role: 'Graphic Designer', bio: 'Designs thumbnails, creatives and premium brand visuals.' },
     ],
     timeline: [
-      { year: '2020', title: 'The Beginning', desc: 'AB DIGITAL SOLUTION was founded with a vision to provide premium digital marketing services to businesses worldwide.' },
+      { year: '2022', title: 'The Beginning', desc: 'AB DIGITAL SOLUTION was founded with a vision to provide premium digital marketing services to businesses worldwide.' },
       { year: '2021', title: 'First 50 Clients', desc: 'Within a year, we onboarded 50+ clients and expanded our team to meet growing demand.' },
       { year: '2022', title: 'Service Expansion', desc: 'We launched new service lines including AI automation, video editing, and influencer marketing.' },
       { year: '2023', title: 'Industry Recognition', desc: 'Received multiple industry awards for excellence in digital marketing and web development.' },

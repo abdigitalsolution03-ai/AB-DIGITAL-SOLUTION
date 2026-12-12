@@ -101,8 +101,8 @@ const blogPostsData: Record<string, BlogPostData> = {
       <p>At AB DIGITAL SOLUTION, we leverage the latest web technologies to build websites and applications that are fast, reliable, and conversion-optimized.</p>
     `,
     category: "Web Development",
-    author: "Deepanshu Singh Adhikari",
-    authorRole: "Technical Lead at AB DIGITAL SOLUTION",
+    author: "AB Digital Solution",
+    authorRole: "Web Development Team at AB DIGITAL SOLUTION",
     date: "Mar 10, 2025",
     readTime: "7 min read",
     tags: ["Web Development", "React", "Next.js", "TypeScript", "Performance"]}};
