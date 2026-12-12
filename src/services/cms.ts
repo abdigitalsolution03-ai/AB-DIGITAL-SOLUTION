@@ -34,7 +34,7 @@ const serverCollections = new Set([
   'clients', 'services', 'settings', 'pageData', 'templates',
 ])
 
-const REMOVED_PEOPLE = ['deepanshu singh adhikari', 'deepanshu']
+const REMOVED_PEOPLE = ['deepanshu singh adhikari', 'deepanshu', 'rajnish yadav', 'rajnish']
 
 function isRemovedPerson(value: unknown): boolean {
   const text = String(value ?? '').toLowerCase()
@@ -398,7 +398,6 @@ const TESTIMONIALS_SEED: Array<Record<string, any>> = [
 const TEAM_SEED: Array<Record<string, any>> = [
   { name: 'Avnish Yadav', role: 'Founder', bio: 'Visionary founder driving strategy and brand growth.', image: '/team/page_1.png', status: 'published' },
   { name: 'Boby Singh', role: 'Co-Founder', bio: 'Co-founder managing operations and client success.', image: '/team/page_2.png', status: 'published' },
-  { name: 'Rajnish Yadav', role: 'Content Writer', bio: 'Crafts engaging copy, captions and scripts that convert.', image: '/team/page_3.png', status: 'published' },
   { name: 'Ansh', role: 'Business Ads', bio: 'Plans and shoots business ads that drive leads and sales.', image: '/team/page_4.png', status: 'published' },
   { name: 'Ansh', role: 'Social Media Manager', bio: 'Manages social growth, content calendars and campaigns.', image: '/team/ansh_smm.png', status: 'published' },
   { name: 'Abhay Sharma', role: 'Video Editor', bio: 'Edits reels and long-form videos focused on retention.', image: '/team/page_5.png', status: 'published' },
