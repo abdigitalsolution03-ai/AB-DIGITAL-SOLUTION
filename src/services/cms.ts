@@ -34,6 +34,25 @@ const serverCollections = new Set([
   'clients', 'services', 'settings', 'pageData', 'templates',
 ])
 
+const REMOVED_PEOPLE = ['deepanshu singh adhikari', 'deepanshu']
+
+function isRemovedPerson(value: unknown): boolean {
+  const text = String(value ?? '').toLowerCase()
+  return REMOVED_PEOPLE.some((name) => text.includes(name))
+}
+
+function scrubRemovedPeople(name: string, items: any[]): any[] {
+  if (name === 'team') {
+    return items.filter((item) => !isRemovedPerson(item?.name))
+  }
+  if (name === 'blog') {
+    return items.map((item) =>
+      isRemovedPerson(item?.author) ? { ...item, author: 'AB Digital Solution' } : item
+    )
+  }
+  return items
+}
+
 export async function pullCMS(): Promise<boolean> {
   try {
     const res = await fetch('/api/cms', { headers: { Accept: 'application/json' } })
@@ -43,8 +62,9 @@ export async function pullCMS(): Promise<boolean> {
     if (!collections || typeof collections !== 'object') return false
     const data = db()
     let changed = false
-    for (const [name, items] of Object.entries(collections)) {
-      if (serverCollections.has(name) && Array.isArray(items)) {
+    for (const [name, rawItems] of Object.entries(collections)) {
+      if (serverCollections.has(name) && Array.isArray(rawItems)) {
+        const items = scrubRemovedPeople(name, rawItems)
         const localItems = data[name]
         if (items.length === 0 && Array.isArray(localItems) && localItems.length > 0) {
           continue

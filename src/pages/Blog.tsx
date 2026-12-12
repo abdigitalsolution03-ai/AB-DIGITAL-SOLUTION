@@ -33,6 +33,11 @@ const hardcodedPosts: BlogPost[] = [
 
 const colors = ["#FF4D4D", "#4D7AFF", "#8B5CF6"] as const;
 
+function cleanAuthor(author?: string): string {
+  const name = (author || '').trim();
+  return /deepanshu/i.test(name) ? 'AB Digital Solution' : (name || 'Admin');
+}
+
 function loadPosts(): BlogPost[] {
   const cms = getAll('blog')
   const published = cms.filter((p: any) => {
@@ -48,7 +53,7 @@ function loadPosts(): BlogPost[] {
       title: p.title,
       excerpt: p.excerpt || '',
       category: (p.categories?.[0]) || 'Marketing',
-      author: p.author || 'Admin',
+      author: cleanAuthor(p.author),
       date: p.createdAt ? new Date(p.createdAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : '',
       readTime: `${Math.ceil((p.content || '').split(' ').length / 200) || 3} min read`,
       color: colors[i % colors.length],
