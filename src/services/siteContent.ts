@@ -141,7 +141,7 @@ const defaultContent: SiteContent = {
     ],
     timeline: [
       { year: '2022', title: 'The Beginning', desc: 'AB DIGITAL SOLUTION was founded with a vision to provide premium digital marketing services to businesses worldwide.' },
-      { year: '2021', title: 'First 50 Clients', desc: 'Within a year, we onboarded 50+ clients and expanded our team to meet growing demand.' },
+      { year: '2022', title: 'First 50 Clients', desc: 'Within a year, we onboarded 50+ clients and expanded our team to meet growing demand.' },
       { year: '2022', title: 'Service Expansion', desc: 'We launched new service lines including AI automation, video editing, and influencer marketing.' },
       { year: '2023', title: 'Industry Recognition', desc: 'Received multiple industry awards for excellence in digital marketing and web development.' },
       { year: '2024', title: 'Global Reach', desc: 'Expanded operations internationally, serving clients across North America, Europe, and Asia.' },
