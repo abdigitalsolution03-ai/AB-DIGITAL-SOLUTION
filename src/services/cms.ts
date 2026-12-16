@@ -395,7 +395,7 @@ const TESTIMONIALS_SEED: Array<Record<string, any>> = [
 ]
 
 const TEAM_SEED: Array<Record<string, any>> = [
-  { name: 'Avnish Yadav', role: 'Founder', bio: 'Visionary founder driving strategy and brand growth.', image: '/team/avnish-founder.svg?v=3', status: 'published' },
+  { name: 'Avnish Yadav', role: 'Founder', bio: 'Visionary founder driving strategy and brand growth.', image: '/team/avnish-founder.svg?v=4', status: 'published' },
   { name: 'Boby Singh', role: 'Co-Founder', bio: 'Co-founder managing operations and client success.', image: '/team/page_2.png', status: 'published' },
   { name: 'Ansh', role: 'Business Ads', bio: 'Plans and shoots business ads that drive leads and sales.', image: '/team/page_4.png', status: 'published' },
   { name: 'Ansh', role: 'Social Media Manager', bio: 'Manages social growth, content calendars and campaigns.', image: '/team/ansh_smm.png', status: 'published' },
