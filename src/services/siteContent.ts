@@ -40,7 +40,7 @@ const defaultContent: SiteContent = {
     headline1: 'WE ARE', headline2: 'AB ', headlineHighlight: 'DIGITAL SOLUTION',
     description: 'We help businesses dominate online through SEO, Website Development, Google Ads, Meta Ads, Social Media Marketing, Branding, AI Automation and Lead Generation.',
     cta1: 'Get Free Consultation', cta1Link: '/contact',
-    cta2: 'View Portfolio', cta2Link: '/portfolio',
+    cta2: 'View Portfolio', cta2Link: 'https://canva.link/lcj94orfkejnl0e',
     stats: [
       { value: 100, suffix: '+', label: 'Happy Clients' },
       { value: 500, suffix: '+', label: 'Projects Done' },
