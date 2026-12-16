@@ -68,7 +68,7 @@ export default function PrivacyPolicy() {
                 <h2 className="text-[#111] text-xl font-bold mb-4">Contact Us</h2>
                 <p className="text-[#111]/70 leading-relaxed">
                   If you have any questions about this Privacy Policy, please contact us at{" "}
-                  <a href="mailto:abdigitalsolution03@gmail.com" className="text-[#60A5FA] font-bold hover:underline">abdigitalsolution03@gmail.com</a>.
+                  <a href="mailto:abdigitalsolution03@gmail.com" className="text-[#60A5FA] font-bold hover:underline">abdigitalsolution03@gmail.com</a>{" "}or call us at{" "}<a href="tel:+918178526092" className="text-[#60A5FA] font-bold hover:underline">081785 26092</a>.
                 </p>
               </div>
             </div>
