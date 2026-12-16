@@ -5,7 +5,7 @@ import AnimatedSection from '@/components/AnimatedSection'
 import YoutubeEmbed from '@/components/YoutubeEmbed'
 
 const hardcodedTeam = [
-  { name: 'Avnish Yadav', role: 'Founder', bio: 'Visionary founder driving digital strategy and brand growth for every client.', color: '#60A5FA', image: '/team/avnish-founder.svg?v=2' },
+  { name: 'Avnish Yadav', role: 'Founder', bio: 'Visionary founder driving digital strategy and brand growth for every client.', color: '#60A5FA', image: '/team/avnish-founder.svg?v=3' },
   { name: 'Boby Singh', role: 'Founder', bio: 'Founder managing operations and making sure every client project succeeds.', color: '#FF4D4D', image: '/team/page_2.png' },
   { name: 'Ansh', role: 'Business Head', bio: 'Plans and shoots high converting business ad campaigns for growing brands.', color: '#EC4899', image: '/team/page_4.png' },
   { name: 'Ansh', role: 'Social Media Manager', bio: 'Manages social media growth, content calendars and daily engagement.', color: '#8B5CF6', image: '/team/ansh_smm.png' },
