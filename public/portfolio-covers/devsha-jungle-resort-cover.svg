@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b2e1f"/><stop offset="0.6" stop-color="#14532d"/><stop offset="1" stop-color="#071f15"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b8860b"/><stop offset="0.5" stop-color="#f6d365"/><stop offset="1" stop-color="#b8860b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="640" cy="110" r="46" fill="#f6d365" fill-opacity="0.9"/>
+  <path d="M0 470 L150 330 L270 430 L400 300 L540 440 L660 340 L800 460 L800 600 L0 600 Z" fill="#052e16" fill-opacity="0.85"/>
+  <path d="M0 520 L180 410 L330 500 L480 390 L640 505 L800 420 L800 600 L0 600 Z" fill="#04150c"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <text x="400" y="215" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="76" letter-spacing="6" fill="#ffffff">DEVSHA</text>
+  <text x="400" y="285" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" letter-spacing="10" fill="#f6d365">JUNGLE RESORT</text>
+  <line x1="270" y1="325" x2="530" y2="325" stroke="url(#gold)" stroke-width="2"/>
+  <text x="400" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="6" fill="#ffffff" fill-opacity="0.9">JIM CORBETT</text>
+</svg>
