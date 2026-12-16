@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c4a6e"/><stop offset="1" stop-color="#065f46"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<circle cx="660" cy="105" r="90" fill="#f6d365" fill-opacity="0.18"/><circle cx="120" cy="500" r="110" fill="#f6d365" fill-opacity="0.14"/>
+<rect x="28" y="28" width="744" height="544" fill="none" stroke="#f6d365" stroke-width="3"/>
+<text x="400" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="72" letter-spacing="4" fill="#ffffff">AAPKA</text><text x="400" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="56" letter-spacing="4" fill="#ffffff">TRAVEL SATHI</text>
+<line x1="280" y1="395" x2="520" y2="395" stroke="#f6d365" stroke-width="2"/>
+<text x="400" y="442" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="6" fill="#f6d365">TRAVEL WITH US</text>
+</svg>
