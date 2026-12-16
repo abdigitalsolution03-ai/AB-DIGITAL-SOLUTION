@@ -148,7 +148,9 @@ export default function Hero() {
             {content.hero.cta1}
           </a>
           <a
-            href={content.hero.cta2Link}
+            href="https://canva.link/lcj94orfkejnl0e"
+            target="_blank"
+            rel="noopener noreferrer"
             className="doodle-btn-outline px-8 py-3.5 text-sm"
           >
             {content.hero.cta2}
