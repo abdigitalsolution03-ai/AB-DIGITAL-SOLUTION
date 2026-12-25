@@ -17,39 +17,39 @@ const QUICK_REPLIES = [
 ];
 
 const GREETING =
-  "Namaste! Main AB Digital Solution ka assistant hoon. Services, packages, portfolio ya contact — kya janna chahenge? Neeche option choose karein ya apna sawal likhein.";
+  "Hello! I am the AB Digital Solution assistant. What would you like to know — services, packages, portfolio or contact details? Choose an option below or type your question.";
 
 function botReply(raw: string): string {
   const q = raw.toLowerCase();
 
   if (/(price|package|packages|cost|charge|kitna|rate|silver|gold|platinum|plan)/.test(q)) {
-    return "Hamare packages:\n• Silver — ₹20,000\n• Gold — ₹30,000\n• Platinum — ₹50,000\n\nAapke business ke hisaab se sahi package choose karne ke liye call/WhatsApp karein: " + PHONE_DISPLAY;
+    return "Our packages:\n• Silver — ₹20,000\n• Gold — ₹30,000\n• Platinum — ₹50,000\n\nTo choose the right package for your business, call or WhatsApp us: " + PHONE_DISPLAY;
   }
   if (/(service|services|kya karte|kya kaam|offer|setup|team|digital|marketing|website|seo|social|ads|reel|video|branding)/.test(q)) {
-    return "AB Digital Solution businesses ko digitally grow karne me help karta hai. Hum pehle aapke business ki requirement samajhte hain, phir complete setup aur team members aapki requirement ke hisaab se dete hain. Aapko ek personal person bhi milta hai jo 24x7 consultation ke liye available rehta hai.";
+    return "AB Digital Solution helps businesses grow digitally. We first understand your business requirements, then provide the complete setup and team members as per your requirement. You also get a personal person available 24x7 for consultation.";
   }
   if (/(portfolio|work|kaam dikha|project|client|sample|example)/.test(q)) {
-    return "Hamara kaam aap yahan dekh sakte hain:\n• Portfolio page: /portfolio\n• Video portfolio: " + CANVA_LINK;
+    return "You can see our work here:\n• Portfolio page: /portfolio\n• Video portfolio: " + CANVA_LINK;
   }
   if (/(contact|phone|number|call|whatsapp|email|mail|baat|sampark)/.test(q)) {
-    return "Aap humse yahan sampark kar sakte hain:\n• Call / WhatsApp: " + PHONE_DISPLAY + "\n• Email: " + EMAIL;
+    return "You can contact us here:\n• Call / WhatsApp: " + PHONE_DISPLAY + "\n• Email: " + EMAIL;
   }
   if (/(team|founder|owner|ceo|avnish|boby|ansh)/.test(q)) {
-    return "Hamari team ke baare me aap Team page par dekh sakte hain: /team\nFounder & CEO: Avnish Yadav.";
+    return "You can meet our team on the Team page: /team\nFounder & CEO: Avnish Yadav.";
   }
   if (/(location|address|kahan|kaha|delhi|ncr|office|city)/.test(q)) {
-    return "Location aur meeting ki details ke liye kripya humse call/WhatsApp par sampark karein: " + PHONE_DISPLAY + " — hum aapko sahi jaankari de denge.";
+    return "For location and meeting details, please call or WhatsApp us: " + PHONE_DISPLAY + " — we will share the right details with you.";
   }
   if (/(start|shuru|join|kaise|process|onboard|begin)/.test(q)) {
-    return "Shuru karna bahut aasan hai — bas call ya WhatsApp karein: " + PHONE_DISPLAY + ". Hum pehle aapke business ki requirement samjhenge, phir aapke liye sahi setup aur team plan karenge.";
+    return "Getting started is easy — just call or WhatsApp us: " + PHONE_DISPLAY + ". We will first understand your business requirements, then plan the right setup and team for you.";
   }
   if (/(hi|hello|hey|namaste|hii|helo)/.test(q)) {
     return GREETING;
   }
   if (/(thank|shukriya|dhanyavad|ok|theek)/.test(q)) {
-    return "Dhanyavaad! Kuch aur janna ho to puchein, ya seedha call/WhatsApp karein: " + PHONE_DISPLAY;
+    return "Thank you! If you would like to know anything else, please ask, or call/WhatsApp us directly: " + PHONE_DISPLAY;
   }
-  return "Maaf kijiye, is sawal ka jawab main yahan nahi de pa raha. Aap seedha hamari team se baat kar sakte hain — Call/WhatsApp: " + PHONE_DISPLAY + " ya Email: " + EMAIL + ". Services, packages, portfolio ya contact ke baare me puchein to main turant bata dunga.";
+  return "Sorry, I cannot answer that question here. You can talk to our team directly — Call/WhatsApp: " + PHONE_DISPLAY + " or Email: " + EMAIL + ". Ask me about services, packages, portfolio or contact details and I will help you right away.";
 }
 
 export default function ChatBot() {
@@ -81,13 +81,13 @@ export default function ChatBot() {
     <>
       <button
         onClick={() => setOpen((o) => !o)}
-        aria-label={open ? "Chat band karein" : "Chat kholein"}
+        aria-label={open ? "Close chat" : "Open chat"}
         className="fixed bottom-[calc(env(safe-area-inset-bottom)+5.5rem)] right-4 md:right-8 z-[9998] h-14 px-4 rounded-full bg-[#60A5FA] border-3 border-[#111111] flex items-center gap-2 text-[#111111] font-bold shadow-[4px_4px_0px_#111111] hover:shadow-[6px_6px_0px_#111111] hover:translate-x-[-2px] hover:translate-y-[-2px] transition-all duration-300"
       >
         <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
           <path strokeLinecap="round" strokeLinejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.86 9.86 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
         </svg>
-        <span className="hidden sm:inline">Chat karein</span>
+        <span className="hidden sm:inline">Chat with us</span>
       </button>
 
       <AnimatePresence>
@@ -108,7 +108,7 @@ export default function ChatBot() {
               </div>
               <button
                 onClick={() => setOpen(false)}
-                aria-label="Chat band karein"
+                aria-label="Close chat"
                 className="w-8 h-8 rounded-full border-2 border-white flex items-center justify-center hover:bg-[#60A5FA] hover:text-[#111111] transition-colors"
               >
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
@@ -179,15 +179,15 @@ export default function ChatBot() {
               <input
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder="Apna sawal likhein…"
-                aria-label="Apna sawal likhein"
+                placeholder="Type your question…"
+                aria-label="Type your question"
                 className="flex-1 min-w-0 rounded-xl border-2 border-[#111111] px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-[#60A5FA]"
               />
               <button
                 type="submit"
                 className="px-4 py-2 rounded-xl border-2 border-[#111111] bg-[#60A5FA] font-bold text-sm text-[#111111] hover:brightness-95 transition"
               >
-                Bhejein
+                Send
               </button>
             </form>
           </motion.div>
