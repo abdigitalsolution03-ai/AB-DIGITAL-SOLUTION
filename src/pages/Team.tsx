@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Helmet } from 'react-helmet-async'
+import { Link } from 'react-router-dom'
 import PageTransition from '@/components/PageTransition'
 import AnimatedSection from '@/components/AnimatedSection'
 import YoutubeEmbed from '@/components/YoutubeEmbed'
@@ -15,8 +16,6 @@ const hardcodedTeam = [
   { name: 'Pooja', role: 'Graphic Designer', bio: 'Designs thumbnails, social creatives and premium brand visuals daily.', color: '#F59E0B', image: '/team/page_8.png' },
 ]
 
-const colors = ['#60A5FA', '#FF4D4D', '#4D7AFF', '#8B5CF6', '#10B981', '#F59E0B', '#EC4899', '#EF4444', '#10B981']
-
 export default function Team() {
   const [teamMembers] = useState(hardcodedTeam)
   return (
@@ -26,42 +25,46 @@ export default function Team() {
         <meta name="description" content="Meet the creative minds behind AB DIGITAL SOLUTION. Our team of experts delivers digital marketing excellence." />
       </Helmet>
 
-      <section className="pt-32 pb-20 px-6 bg-white" style={{ backgroundColor: '#ffffff' }}>
+      <section className="pt-32 pb-20 px-6" style={{ background: 'linear-gradient(180deg, #ffffff 0%, #f5f9ff 100%)' }}>
         <div className="max-w-[1280px] mx-auto">
           <AnimatedSection className="text-center mb-16">
-            <span className="section-label">Our Team</span>
-            <h1 className="text-5xl md:text-7xl font-bold text-[#111] mt-6 tracking-tight" style={{ color: '#111111' }}>
-              Meet the <span className="text-[#60A5FA]" style={{ color: '#60A5FA' }}>Experts</span>
+            <span
+              className="inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-bold tracking-[0.2em] uppercase"
+              style={{ backgroundColor: '#e8f1fe', color: '#2563EB' }}
+            >
+              <span className="w-2 h-2 rounded-full" style={{ backgroundColor: '#2563EB' }} />
+              Our Team
+            </span>
+            <h1 className="text-5xl md:text-7xl font-bold mt-6 tracking-tight" style={{ color: '#0f1e3d' }}>
+              Meet <span style={{ color: '#2563EB' }}>Our Team</span>
             </h1>
-            <p className="text-gray-500 mt-4 max-w-2xl mx-auto text-lg" style={{ color: '#6b7280' }}>
+            <p className="mt-5 max-w-2xl mx-auto text-lg" style={{ color: '#4b5563' }}>
               A powerhouse of creative strategists, tech wizards, and marketing mavericks — we don't just follow trends, we set them.
             </p>
+            <div className="mx-auto mt-6 h-1 w-16 rounded-full" style={{ backgroundColor: '#2563EB' }} />
           </AnimatedSection>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-14">
             {teamMembers.map((member, i) => (
-              <div
-                key={`${member.name}-${member.role}-${i}`}
-                className="rounded-2xl p-8 text-center group"
-                style={{ backgroundColor: '#ffffff', color: '#111111' }}
-              >
+              <div key={`${member.name}-${member.role}-${i}`} className="text-center group px-2">
                 {member.image ? (
                   <img
                     src={member.image}
                     alt={member.name}
-                    className="w-32 h-32 mx-auto rounded-full object-cover mb-5 group-hover:scale-105 transition-transform"
+                    className="w-36 h-36 sm:w-44 sm:h-44 lg:w-48 lg:h-48 mx-auto rounded-full object-cover group-hover:scale-105 transition-transform"
+                    style={{ boxShadow: '0 0 0 6px #ffffff, 0 0 0 8px #dbeafe, 0 18px 36px rgba(37, 99, 235, 0.18)' }}
                   />
                 ) : (
                   <div
-                    className="w-32 h-32 mx-auto rounded-full flex items-center justify-center text-3xl font-bold text-white mb-5"
-                    style={{ backgroundColor: member.color }}
+                    className="w-36 h-36 sm:w-44 sm:h-44 lg:w-48 lg:h-48 mx-auto rounded-full flex items-center justify-center text-4xl font-bold text-white"
+                    style={{ backgroundColor: member.color, boxShadow: '0 0 0 6px #ffffff, 0 0 0 8px #dbeafe, 0 18px 36px rgba(37, 99, 235, 0.18)' }}
                   >
                     {member.name.split(' ').map(n => n[0]).join('')}
                   </div>
                 )}
-                <h3 className="text-xl font-bold mb-1" style={{ color: '#111111' }}>{member.name}</h3>
-                <p className="text-sm font-semibold mb-3" style={{ color: '#60A5FA' }}>{member.role}</p>
-                <p className="text-sm leading-relaxed" style={{ color: '#4b5563', minHeight: '2.5rem' }}>{member.bio}</p>
+                <h3 className="text-xl font-bold mt-6 mb-1" style={{ color: '#0f1e3d' }}>{member.name}</h3>
+                <p className="text-sm font-semibold mb-3" style={{ color: '#2563EB' }}>{member.role}</p>
+                <p className="text-sm leading-relaxed max-w-[260px] mx-auto" style={{ color: '#6b7280' }}>{member.bio}</p>
                 {member.videoUrl && (
                   <div className="mt-5">
                     <YoutubeEmbed url={member.videoUrl} title={`${member.name} video`} />
@@ -70,6 +73,34 @@ export default function Team() {
               </div>
             ))}
           </div>
+
+          <AnimatedSection className="mt-20">
+            <div
+              className="rounded-3xl px-8 py-10 md:px-12 flex flex-col md:flex-row items-center justify-between gap-6"
+              style={{ background: 'linear-gradient(90deg, #eef4ff 0%, #e0ecff 100%)' }}
+            >
+              <div className="text-center md:text-left">
+                <h2 className="text-2xl md:text-3xl font-bold" style={{ color: '#0f1e3d' }}>Want to work with us?</h2>
+                <p className="mt-1" style={{ color: '#4b5563' }}>Let's build something great together.</p>
+              </div>
+              <div className="flex flex-wrap justify-center gap-4">
+                <Link
+                  to="/careers"
+                  className="rounded-full px-7 py-3 font-semibold text-white transition-transform hover:scale-105"
+                  style={{ backgroundColor: '#2563EB' }}
+                >
+                  Join Our Team →
+                </Link>
+                <Link
+                  to="/services"
+                  className="rounded-full px-7 py-3 font-semibold transition-transform hover:scale-105"
+                  style={{ backgroundColor: '#ffffff', color: '#0f1e3d', border: '1px solid #c7d7f5' }}
+                >
+                  Explore Our Services →
+                </Link>
+              </div>
+            </div>
+          </AnimatedSection>
         </div>
       </section>
     </PageTransition>
