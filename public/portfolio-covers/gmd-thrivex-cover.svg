@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#052e2b"/><stop offset="1" stop-color="#14532d"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8860b"/><stop offset="0.5" stop-color="#f6d365"/><stop offset="1" stop-color="#b8860b"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<circle cx="660" cy="105" r="90" fill="#f6d365" fill-opacity="0.16"/><circle cx="120" cy="500" r="110" fill="#f6d365" fill-opacity="0.12"/><polyline points="290,185 355,145 410,165 475,105 525,80" fill="none" stroke="#f6d365" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M495 78 L528 76 L524 110" fill="none" stroke="#f6d365" stroke-width="5" stroke-linecap="round"/><g fill="#f6d365" fill-opacity="0.35"><rect x="300" y="160" width="26" height="45"/><rect x="375" y="140" width="26" height="65"/><rect x="450" y="115" width="26" height="90"/></g>
+<rect x="28" y="28" width="744" height="544" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<rect x="42" y="42" width="716" height="516" fill="none" stroke="#f6d365" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="400" y="285" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="72" letter-spacing="4" fill="#ffffff">SURAJ PAUL</text>
+<line x1="280" y1="350" x2="520" y2="350" stroke="url(#gold)" stroke-width="2"/>
+<text x="400" y="398" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="6" fill="#f6d365">GMD THRIVEX - FINANCE</text>
+</svg>

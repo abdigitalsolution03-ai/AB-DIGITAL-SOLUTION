@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#134e4a"/><stop offset="1" stop-color="#581c87"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8860b"/><stop offset="0.5" stop-color="#f6d365"/><stop offset="1" stop-color="#b8860b"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<circle cx="660" cy="105" r="90" fill="#f6d365" fill-opacity="0.16"/><circle cx="120" cy="500" r="110" fill="#f6d365" fill-opacity="0.12"/><path d="M400 150 C400 105 315 105 315 150 C315 195 400 195 400 150 C400 105 485 105 485 150 C485 195 400 195 400 150 Z" fill="none" stroke="#f6d365" stroke-width="6"/>
+<rect x="28" y="28" width="744" height="544" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<rect x="42" y="42" width="716" height="516" fill="none" stroke="#f6d365" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="400" y="250" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="66" letter-spacing="4" fill="#ffffff">ANYTIME</text><text x="400" y="332" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="54" letter-spacing="4" fill="#ffffff">IMPRESSIONS</text>
+<line x1="280" y1="397" x2="520" y2="397" stroke="url(#gold)" stroke-width="2"/>
+<text x="400" y="445" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="6" fill="#f6d365">CONTENT CREATOR</text>
+</svg>

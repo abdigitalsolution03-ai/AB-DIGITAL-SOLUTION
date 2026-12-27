@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a2e05"/><stop offset="1" stop-color="#365314"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8860b"/><stop offset="0.5" stop-color="#f6d365"/><stop offset="1" stop-color="#b8860b"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<circle cx="660" cy="105" r="90" fill="#f6d365" fill-opacity="0.16"/><circle cx="120" cy="500" r="110" fill="#f6d365" fill-opacity="0.12"/><g fill="#052e16" fill-opacity="0.85"><rect x="300" y="120" width="52" height="90"/><rect x="365" y="85" width="62" height="125"/><rect x="440" y="135" width="48" height="75"/></g><g fill="#f6d365"><rect x="315" y="140" width="9" height="9"/><rect x="332" y="165" width="9" height="9"/><rect x="383" y="105" width="9" height="9"/><rect x="402" y="132" width="9" height="9"/><rect x="383" y="160" width="9" height="9"/><rect x="455" y="155" width="9" height="9"/></g><path d="M400 70 C430 35 470 40 478 42 C476 78 440 100 405 88" fill="#84cc16" fill-opacity="0.9"/>
+<rect x="28" y="28" width="744" height="544" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<rect x="42" y="42" width="716" height="516" fill="none" stroke="#f6d365" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="400" y="250" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="64" letter-spacing="4" fill="#ffffff">EARTHWELL</text><text x="400" y="332" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" letter-spacing="4" fill="#ffffff">INFRABUILD</text>
+<line x1="280" y1="397" x2="520" y2="397" stroke="url(#gold)" stroke-width="2"/>
+<text x="400" y="445" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="6" fill="#f6d365">REAL ESTATE</text>
+</svg>
