@@ -1,5 +1,5 @@
 // Google Analytics / gtag utilities for React components
-// Replace G-XXXXXXXXXX with your actual GA4 Measurement ID in index.html
+// GA4 Measurement ID is configured in index.html
 
 declare global {
   interface Window {
@@ -8,7 +8,7 @@ declare global {
   }
 }
 
-const GA_MEASUREMENT_ID = 'G-XXXXXXXXXX'; // Replace with your GA4 Measurement ID
+const GA_MEASUREMENT_ID = 'G-MBD1Z4YEZW';
 
 /**
  * Track a page view (call on route change)
@@ -161,7 +161,7 @@ export function trackTiming(name: string, value: number, category: string = 'per
  */
 export function initEnhancedMeasurement() {
   if (typeof window !== 'undefined' && window.gtag) {
-    window.gtag('config', 'G-XXXXXXXXXX', {
+    window.gtag('config', 'G-MBD1Z4YEZW', {
       enhanced_measurement: true,
     });
   }
