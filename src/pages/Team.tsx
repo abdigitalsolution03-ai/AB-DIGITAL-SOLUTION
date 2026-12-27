@@ -6,14 +6,14 @@ import AnimatedSection from '@/components/AnimatedSection'
 import YoutubeEmbed from '@/components/YoutubeEmbed'
 
 const hardcodedTeam = [
-  { name: 'Avnish Yadav', role: 'Founder', bio: 'Visionary founder driving digital strategy and brand growth for every client.', color: '#60A5FA', image: '/team/avnish-founder.svg?v=4' },
-  { name: 'Boby Singh', role: 'Founder', bio: 'Founder managing operations and making sure every client project succeeds.', color: '#FF4D4D', image: '/team/page_2.png' },
-  { name: 'Ansh', role: 'Business Head', bio: 'Plans and shoots high converting business ad campaigns for growing brands.', color: '#EC4899', image: '/team/page_4.png' },
-  { name: 'Ansh', role: 'Social Media Manager', bio: 'Manages social media growth, content calendars and daily engagement.', color: '#8B5CF6', image: '/team/ansh_smm.png' },
-  { name: 'Abhay Sharma', role: 'Video Editor', bio: 'Edits reels and long form videos focused on retention and growth.', color: '#10B981', image: '/team/page_5.png' },
-  { name: 'Subham', role: 'Performance Marketer', bio: 'Runs data driven Meta and Google Ads campaigns for maximum ROI.', color: '#EF4444', image: '/team/page_6.png' },
-  { name: 'Shubham', role: 'Software Engineer', bio: 'Builds scalable web applications and robust backend systems with clean code.', color: '#10B981', image: '/team/subham.png' },
-  { name: 'Pooja', role: 'Graphic Designer', bio: 'Designs thumbnails, social creatives and premium brand visuals daily.', color: '#F59E0B', image: '/team/page_8.png' },
+  { name: 'Avnish Yadav', role: 'Founder', bio: 'Visionary founder driving digital strategy and brand growth for every client.', color: '#60A5FA', image: '/team/avnish-founder.svg?v=4', photoStyle: { width: '153.2%', left: '-26.4%', top: '-48.5%' } },
+  { name: 'Boby Singh', role: 'Founder', bio: 'Founder managing operations and making sure every client project succeeds.', color: '#FF4D4D', image: '/team/page_2.png', photoStyle: { width: '157.4%', left: '-28.7%', top: '-48.4%' } },
+  { name: 'Ansh', role: 'Business Head', bio: 'Plans and shoots high converting business ad campaigns for growing brands.', color: '#EC4899', image: '/team/page_4.png', photoStyle: { width: '157.4%', left: '-28.7%', top: '-48.4%' } },
+  { name: 'Ansh', role: 'Social Media Manager', bio: 'Manages social media growth, content calendars and daily engagement.', color: '#8B5CF6', image: '/team/ansh_smm.png', photoStyle: { width: '157.4%', left: '-28.7%', top: '-48.4%' } },
+  { name: 'Abhay Sharma', role: 'Video Editor', bio: 'Edits reels and long form videos focused on retention and growth.', color: '#10B981', image: '/team/page_5.png', photoStyle: { width: '157.4%', left: '-28.7%', top: '-48.4%' } },
+  { name: 'Subham', role: 'Performance Marketer', bio: 'Runs data driven Meta and Google Ads campaigns for maximum ROI.', color: '#EF4444', image: '/team/page_6.png', photoStyle: { width: '157.4%', left: '-28.7%', top: '-48.4%' } },
+  { name: 'Shubham', role: 'Software Engineer', bio: 'Builds scalable web applications and robust backend systems with clean code.', color: '#10B981', image: '/team/subham.png', photoStyle: { width: '157.4%', left: '-28.7%', top: '-26.3%' } },
+  { name: 'Pooja', role: 'Graphic Designer', bio: 'Designs thumbnails, social creatives and premium brand visuals daily.', color: '#F59E0B', image: '/team/page_8.png', photoStyle: { width: '157.4%', left: '-28.7%', top: '-48.4%' } },
 ]
 
 export default function Team() {
@@ -48,15 +48,20 @@ export default function Team() {
             {teamMembers.map((member, i) => (
               <div key={`${member.name}-${member.role}-${i}`} className="text-center group px-2">
                 {member.image ? (
-                  <img
-                    src={member.image}
-                    alt={member.name}
-                    className="w-36 h-36 sm:w-44 sm:h-44 lg:w-48 lg:h-48 mx-auto rounded-full object-cover group-hover:scale-105 transition-transform"
+                  <div
+                    className="relative overflow-hidden w-[min(40vw,10rem)] h-[min(40vw,10rem)] sm:w-48 sm:h-48 lg:w-56 lg:h-56 mx-auto rounded-full group-hover:scale-105 transition-transform"
                     style={{ boxShadow: '0 0 0 6px #ffffff, 0 0 0 8px #dbeafe, 0 18px 36px rgba(37, 99, 235, 0.18)' }}
-                  />
+                  >
+                    <img
+                      src={member.image}
+                      alt={member.name}
+                      className="absolute max-w-none"
+                      style={member.photoStyle}
+                    />
+                  </div>
                 ) : (
                   <div
-                    className="w-36 h-36 sm:w-44 sm:h-44 lg:w-48 lg:h-48 mx-auto rounded-full flex items-center justify-center text-4xl font-bold text-white"
+                    className="w-[min(40vw,10rem)] h-[min(40vw,10rem)] sm:w-48 sm:h-48 lg:w-56 lg:h-56 mx-auto rounded-full flex items-center justify-center text-4xl font-bold text-white"
                     style={{ backgroundColor: member.color, boxShadow: '0 0 0 6px #ffffff, 0 0 0 8px #dbeafe, 0 18px 36px rgba(37, 99, 235, 0.18)' }}
                   >
                     {member.name.split(' ').map(n => n[0]).join('')}
