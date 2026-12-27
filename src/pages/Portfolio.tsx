@@ -91,7 +91,7 @@ export default function Portfolio() {
             <AnimatePresence mode="popLayout">
               {filtered.map((project, i) => {
                 const link = project.instagramUrl || project.videoUrl;
-                const cover = project.videoThumb || project.image;
+                const cover = project.image || project.videoThumb;
                 return (
                   <motion.article
                     key={project.title}
@@ -116,13 +116,6 @@ export default function Portfolio() {
                             {project.title.charAt(0).toUpperCase()}
                           </span>
                         </div>
-                      )}
-                      {project.channelAvatar && (
-                        <img
-                          src={project.channelAvatar}
-                          alt={`${project.title} channel`}
-                          className="absolute bottom-3 left-3 w-9 h-9 rounded-full border-2 border-white bg-white object-cover shadow"
-                        />
                       )}
                       {link && (
                         <a
